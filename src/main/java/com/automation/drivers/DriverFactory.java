@@ -94,7 +94,7 @@ public class DriverFactory {
             options.addArguments("--headless=new");
         }
         options.addArguments("--remote-allow-origins=*");
-        options.addArguments("--disable-dev-shm-usage");
+        options.addArguments("--disable-dev-shm-usage"); 
         options.addArguments("--no-sandbox");
         return options;
     }
